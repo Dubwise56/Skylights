@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <GlassPane.label>Vitre</GlassPane.label>
-  <GlassPane.description>Une vitre de verre utilisée pour la fabrication de puits de lumière.</GlassPane.description>
+  <GlassPane.label>vitre</GlassPane.label>
+  <GlassPane.description>Une vitre encadrée qui sert à fabriquer des puits de lumière.</GlassPane.description>
 
 
 </LanguageData>
