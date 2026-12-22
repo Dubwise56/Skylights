@@ -2,11 +2,11 @@
 <LanguageData>
 <NotUnderConstructedRoof>Doit être placé sur un toit construit</NotUnderConstructedRoof>
   <RemoveSkylights>Supprimer les puits de lumière</RemoveSkylights>
-  <DeconstructLights>Désigner des puits de lumière pour la déconstruction</DeconstructLights>
-  <MustBeSkylight>Doit être un puit de lumière</MustBeSkylight>
-  <NotWithinRoomBounds>Pas dans les limites de la chambre</NotWithinRoomBounds>
+  <DeconstructLights>Désigne les puits de lumière à déconstruire</DeconstructLights>
+  <MustBeSkylight>Doit être un puits de lumière</MustBeSkylight>
+  <NotWithinRoomBounds>Hors des limites de la pièce</NotWithinRoomBounds>
   <hideWindows>Masquer les fenêtres</hideWindows>
-  <hideWindowsTip>Masquer les puits de lumière, n'oubliez pas qu'ils sont là !</hideWindowsTip>
+  <hideWindowsTip>Masque le cadre des puits de lumière. N'oubliez pas qu'ils sont là !</hideWindowsTip>
   <SunlightHeatsRoom>La lumière du soleil chauffe les pièces</SunlightHeatsRoom>
   <SunlightHeatsRoomTip>Les puits de lumière émettent de la chaleur lorsque le soleil brille</SunlightHeatsRoomTip> 
 </LanguageData>
